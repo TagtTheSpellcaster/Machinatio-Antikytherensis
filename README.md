@@ -1,10 +1,10 @@
 # Machinatio Anticytherensis
 
-![Versione](https://img.shields.io/badge/versione-1.1-b08a45)
+![Versione](https://img.shields.io/badge/versione-1.1.1-b08a45)
 ![Formato](https://img.shields.io/badge/formato-HTML%20singolo-lightgrey)
 ![Rete](https://img.shields.io/badge/rete-non%20necessaria-lightgrey)
 
-Emulatore cinematico del Meccanismo di Antikythera in un unico file HTML (Canvas 2D), per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 014; il numero è una scelta di Claude, da confermare). Il piè di pagina riporta «OFFICINA DEGLI ENIGMI · Machina N° 014» e «VERSIONE 1.1 – 1894».
+Emulatore cinematico del Meccanismo di Antikythera in un unico file HTML (Canvas 2D), per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 014). Il piè di pagina riporta «OFFICINA DEGLI ENIGMI · Machina N° 014» e «VERSIONE 1.1.1».
 
 L'applicazione di partenza è stata fornita dall'autore (versione 0.9). Grafica e struttura sono rimaste quelle originali; le modifiche riguardano tutorial, correzioni dei contenuti e del modello, font.
 
@@ -53,10 +53,11 @@ Non verificato:
 - **1.0.3**: sovrapposizioni nelle viste corrette (quadranti ausiliari, titoli delle spirali, ruote, legenda del Saros, testo sotto il grafico); segno «+-0.0%» corretto.
 - **1.0.4**: più spazio fra il quadrante callippico e il titolo della spirale del Saros nella vista complessiva.
 - **1.1**: tooltip nello stile dell'app su schede, interruttori, pulsanti di controllo, cursore di velocità, pulsanti del percorso guidato e manovella; opzione «Mostra tooltip» accanto a «Sigle ruote dentate» (ricordata nel browser).
+- **1.1.1**: tolto l'anno dal piè di pagina (il meccanismo fu scoperto nel 1900).
 
 ## Licenza
 
 Da definire con l'autore.
 
 ---
-OFFICINA DEGLI ENIGMI · Machina N° 014 · VERSIONE 1.1 – 1894
+OFFICINA DEGLI ENIGMI · Machina N° 014 · VERSIONE 1.1.1
