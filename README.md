@@ -4,7 +4,6 @@
 [![Licenza contenuti: CC BY-SA 4.0](https://img.shields.io/badge/licenza%20contenuti-CC%20BY--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-sa/4.0/deed.it)
 ![Versione](https://img.shields.io/badge/versione-1.1.1-b08a45)
 ![Formato](https://img.shields.io/badge/formato-HTML%20singolo-lightgrey)
-![Rete](https://img.shields.io/badge/rete-non%20necessaria-lightgrey)
 
 Emulatore cinematico del Meccanismo di Antikythera in un unico file HTML (Canvas 2D), per studenti delle scuole medie inferiori e superiori. Fa parte della serie OFFICINA DEGLI ENIGMI (Machina N° 014).
 
